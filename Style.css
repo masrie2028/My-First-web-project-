@@ -1,0 +1,58 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: red;
+    margin: 0;
+    padding: 20px;
+}
+
+
+h1 {
+    text-align: center;
+    color: #123c69;
+    font-size: 25px;
+}
+
+
+h2 {
+    text-align: center;
+    color: #2563eb;
+}
+
+/* Form design */
+form {
+    background-color: yellow;
+    max-width: 400px;
+    margin: 20px auto;
+    padding: 25px;
+    border-radius: 10px;
+}
+
+/* Labels */
+label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+}
+
+/* Input and select */
+input, select {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    box-sizing: border-box;
+}
+
+/* Buttons */
+input[type="submit"] {
+    background-color: #2563eb;
+    color: white;
+    border: none;
+}
+
+input[type="reset"] {
+    background-color: blue;
+    color: red;
+    border: none;
+}
